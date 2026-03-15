@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+ipch/
+
+# Compiled output
+*.exe
+*.obj
+*.pdb
+*.ilk
+
+# CSV results
+*.csv
